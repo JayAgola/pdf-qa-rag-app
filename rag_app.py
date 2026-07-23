@@ -102,7 +102,7 @@ Answer:"""
 # ---- MAIN ----
 if __name__ == "__main__":
     # First time: ingest a PDF
-    # ingest_pdf("sample.pdf")  # uncomment this line to ingest
+    # ingest_pdf("Question_bank.pdf")  # uncomment this line to ingest
 
     # Then ask questions
     while True:
