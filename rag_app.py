@@ -15,7 +15,7 @@
 #     SUPABASE_URL,
 #     SUPABASE_ANON_KEY
 # )
-# llm = ChatGroq(model="llama-3.1-8b-instant")
+# llm = ChatGroq(model="openai/gpt-oss-20b")
 
 # # 1. Load + chunk PDF
 # loader = PyPDFLoader("sample.pdf")
@@ -53,7 +53,7 @@ load_dotenv()
 # Init clients (all free)
 embedder = SentenceTransformer('all-MiniLM-L6-v2')
 supabase = create_client(os.getenv("SUPABASE_URL"), os.getenv("SUPABASE_ANON_KEY"))
-llm = ChatGroq(api_key=os.getenv("GROQ_API_KEY"), model="llama-3.1-8b-instant")
+llm = ChatGroq(api_key=os.getenv("GROQ_API_KEY"), model="openai/gpt-oss-20b")
 
 # ---- INGEST: Load PDF and store in Supabase ----
 def ingest_pdf(pdf_path):
